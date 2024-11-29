@@ -1,3 +1,6 @@
+Basic usage and gameplay can be obtained by watching these videos. They give a general idea of how the tool should be used and what the user can expect during the gear building process.
+
+
 This video I made is when the tool was released. It just gives the general idea nowadays
 
 [![](http://img.youtube.com/vi/u7DkYXx9W4Y/0.jpg)](http://www.youtube.com/watch?v=u7DkYXx9W4Y "")  
