@@ -9,10 +9,10 @@ Basic usage and gameplay can be obtained by watching this video. It is quite old
 [![](http://img.youtube.com/vi/u7DkYXx9W4Y/2.jpg)](http://www.youtube.com/watch?v=u7DkYXx9W4Y "")
 [![](http://img.youtube.com/vi/u7DkYXx9W4Y/3.jpg)](http://www.youtube.com/watch?v=u7DkYXx9W4Y "")
 
-[![](http://img.youtube.com/vi/u7DkYXx9W4Y/0.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")  
-[![](http://img.youtube.com/vi/u7DkYXx9W4Y/1.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")
-[![](http://img.youtube.com/vi/u7DkYXx9W4Y/2.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")
-[![](http://img.youtube.com/vi/u7DkYXx9W4Y/3.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")
+[![](http://img.youtube.com/vi/W3qSTv3dz-I/0.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")  
+[![](http://img.youtube.com/vi/W3qSTv3dz-I/1.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")
+[![](http://img.youtube.com/vi/W3qSTv3dz-I/2.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")
+[![](http://img.youtube.com/vi/W3qSTv3dz-I/3.jpg)](http://www.youtube.com/watch?v=W3qSTv3dz-I "")
 
 
 https://youtu.be/W3qSTv3dz-I
